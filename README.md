@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Jiwan Humagain</h1>
+<!-- <h1 align="center">Hi 👋, I'm Jiwan Humagain</h1>
 <h3 align="center">Aspiring software engineer with a solid foundation in Computer Engineering and hands-on experience in developing innovative software solutions. Dedicated to learning in cutting-edge technologies such as Angular,.NET and python. I am dedicated to developing cutting-edge solutions that address real-world challenges</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=jiwanhumagain&label=Profile%20views&color=0e75b6&style=flat" alt="jiwanhumagain" /> </p>
@@ -18,4 +18,4 @@
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=jiwanhumagain&show_icons=true&locale=en" alt="jiwanhumagain" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=jiwanhumagain&" alt="jiwanhumagain" /></p>
-
+ -->
